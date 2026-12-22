@@ -62,3 +62,4 @@ Write the response model before you touch the prompt. Everyone wants to fiddle w
 Mirascope is an open source project maintained by its authors; the name and any associated marks belong to them. This page is an independent write-up and is not affiliated with or endorsed by the project. Windows and Python are trademarks of their respective owners.
 
 <!-- m:54b517371f -->
+
